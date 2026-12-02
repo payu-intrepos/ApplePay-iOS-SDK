@@ -1,0 +1,99 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.3.3 effective-5.10 (swiftlang-6.3.3.1.3 clang-2100.1.1.101)
+// swift-module-flags: -target arm64-apple-ios15.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name PayUApplePayKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.3
+import Foundation
+import PassKit
+import PayUAnalyticsKit
+import PayUCrashReporter
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+@objc(PayUApplePayConfiguration) final public class PayUApplePayConfiguration : ObjectiveC.NSObject {
+  @objc final public let merchantKey: Swift.String
+  @objc final public var merchantName: Swift.String?
+  @objc final public var merchantId: Swift.String?
+  @objc final public let transactionId: Swift.String
+  @objc final public let amount: Swift.String
+  @objc final public let productInfo: Swift.String
+  @objc final public let firstName: Swift.String
+  @objc final public let email: Swift.String
+  @objc final public let phone: Swift.String
+  @objc final public var lastName: Swift.String?
+  @objc final public var city: Swift.String?
+  @objc final public var state: Swift.String?
+  @objc final public var address1: Swift.String?
+  @objc final public var zipcode: Swift.String?
+  @objc final public var ipAddress: Swift.String?
+  @objc final public let currencyCode: Swift.String
+  @objc final public let countryCode: Swift.String
+  @objc final public var supportedNetworks: [PassKit.PKPaymentNetwork]
+  @objc final public var billingAddress: PassKit.PKContact?
+  @objc final public var shippingAddress: PassKit.PKContact?
+  @objc final public var shippingMethods: [PassKit.PKShippingMethod]?
+  @objc final public let environment: PayUApplePayKit.PayUEnvironment
+  @objc final public var authOnly: Swift.Bool
+  @objc public init(merchantKey: Swift.String, merchantName: Swift.String, transactionId: Swift.String, amount: Swift.String, productInfo: Swift.String, firstName: Swift.String, email: Swift.String, phone: Swift.String, environment: PayUApplePayKit.PayUEnvironment, currencyCode: Swift.String = "INR", countryCode: Swift.String = "IN")
+  @objc deinit
+}
+@objc(PayUEnvironment) public enum PayUEnvironment : Swift.Int {
+  case PROD
+  case UAT
+  public init?(rawValue: Swift.Int)
+  public typealias RawValue = Swift.Int
+  public var rawValue: Swift.Int {
+    get
+  }
+}
+@objc(PayUApplePayDelegate) public protocol PayUApplePayDelegate {
+  @objc(onPaymentSuccess:) func onPaymentSuccess(response: [Swift.String : Any])
+  @objc(onAuthenticateSuccess:) func onAuthenticateSuccess(response: [Swift.String : Any])
+  @objc(onFailure:) func onFailure(error: PayUApplePayKit.PayUFailure)
+  @objc(onError:) func onError(error: any Swift.Error)
+  @objc(onCancel) func onCancel()
+  @objc(generateHash:completion:) func generateHash(hashData: [Swift.String : Swift.String], completion: @escaping ([Swift.String : Swift.String]) -> Swift.Void)
+}
+@_hasMissingDesignatedInitializers @objc(PayUFailure) final public class PayUFailure : ObjectiveC.NSObject {
+  @objc final public let code: Swift.String?
+  @objc final public let message: Swift.String
+  @objc final public let isRetryable: Swift.Bool
+  @objc final public let retryCount: Foundation.NSNumber?
+  @objc final public let raw: [Swift.String : Any]?
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(PayUApplePay) final public class PayUApplePay : ObjectiveC.NSObject {
+  @objc override dynamic public init()
+  @objc public static func initializeSDK()
+  @objc final public func canMakePayment(configuration: PayUApplePayKit.PayUApplePayConfiguration, delegate: any PayUApplePayKit.PayUApplePayDelegate, completion: @escaping (Swift.Bool) -> Swift.Void)
+  @objc final public func initiateApplePayPayment(viewController: UIKit.UIViewController, delegate: any PayUApplePayKit.PayUApplePayDelegate, configuration: PayUApplePayKit.PayUApplePayConfiguration? = nil)
+  @objc deinit
+}
+public enum PayUError : Swift.Error, Foundation.LocalizedError, Foundation.CustomNSError {
+  case invalidConfiguration(Swift.String)
+  case network(underlying: any Swift.Error)
+  case sessionCreationFailed(Swift.String)
+  case decryptionFailed(Swift.String)
+  case invalidResponse(Swift.String)
+  case invalidToken
+  case hashGenerationFailed
+  case unknown(Swift.String)
+  case paymentAlreadyInProgress
+  public var errorDescription: Swift.String? {
+    get
+  }
+  public static var errorDomain: Swift.String {
+    get
+  }
+  public var errorCode: Swift.Int {
+    get
+  }
+  public var errorUserInfo: [Swift.String : Any] {
+    get
+  }
+}
+extension PayUApplePayKit.PayUEnvironment : Swift.Equatable {}
+extension PayUApplePayKit.PayUEnvironment : Swift.Hashable {}
+extension PayUApplePayKit.PayUEnvironment : Swift.RawRepresentable {}

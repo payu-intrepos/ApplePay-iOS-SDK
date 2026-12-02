@@ -1,0 +1,5251 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "PayUApplePayKit",
+    "printedName": "PayUApplePayKit",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUApplePayConfiguration",
+        "printedName": "PayUApplePayConfiguration",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "merchantKey",
+            "printedName": "merchantKey",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)merchantKey",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11merchantKeySSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)merchantKey",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11merchantKeySSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "merchantName",
+            "printedName": "merchantName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)merchantName",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12merchantNameSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)merchantName",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12merchantNameSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setMerchantName:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12merchantNameSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC12merchantNameSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12merchantNameSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "merchantId",
+            "printedName": "merchantId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)merchantId",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC10merchantIdSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)merchantId",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC10merchantIdSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setMerchantId:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC10merchantIdSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC10merchantIdSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC10merchantIdSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "transactionId",
+            "printedName": "transactionId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)transactionId",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC13transactionIdSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)transactionId",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC13transactionIdSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "amount",
+            "printedName": "amount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)amount",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC6amountSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)amount",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC6amountSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "productInfo",
+            "printedName": "productInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)productInfo",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11productInfoSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)productInfo",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11productInfoSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "firstName",
+            "printedName": "firstName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)firstName",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9firstNameSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)firstName",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9firstNameSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "email",
+            "printedName": "email",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)email",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5emailSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)email",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5emailSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "phone",
+            "printedName": "phone",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)phone",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5phoneSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)phone",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5phoneSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "lastName",
+            "printedName": "lastName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)lastName",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8lastNameSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)lastName",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8lastNameSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setLastName:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8lastNameSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC8lastNameSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8lastNameSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "city",
+            "printedName": "city",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)city",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC4citySSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)city",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC4citySSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setCity:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC4citySSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC4citySSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC4citySSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "state",
+            "printedName": "state",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)state",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5stateSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)state",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5stateSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setState:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5stateSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC5stateSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC5stateSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "address1",
+            "printedName": "address1",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)address1",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8address1SSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)address1",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8address1SSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setAddress1:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8address1SSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC8address1SSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8address1SSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "zipcode",
+            "printedName": "zipcode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)zipcode",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC7zipcodeSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)zipcode",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC7zipcodeSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setZipcode:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC7zipcodeSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC7zipcodeSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC7zipcodeSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ipAddress",
+            "printedName": "ipAddress",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)ipAddress",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9ipAddressSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)ipAddress",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9ipAddressSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setIpAddress:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9ipAddressSSSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC9ipAddressSSSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC9ipAddressSSSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "currencyCode",
+            "printedName": "currencyCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)currencyCode",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12currencyCodeSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)currencyCode",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC12currencyCodeSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "countryCode",
+            "printedName": "countryCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)countryCode",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11countryCodeSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)countryCode",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11countryCodeSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "supportedNetworks",
+            "printedName": "supportedNetworks",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[PassKit.PKPaymentNetwork]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PKPaymentNetwork",
+                    "printedName": "PassKit.PKPaymentNetwork",
+                    "usr": "c:@T@PKPaymentNetwork"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)supportedNetworks",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC17supportedNetworksSaySo16PKPaymentNetworkaGvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[PassKit.PKPaymentNetwork]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKPaymentNetwork",
+                        "printedName": "PassKit.PKPaymentNetwork",
+                        "usr": "c:@T@PKPaymentNetwork"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)supportedNetworks",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC17supportedNetworksSaySo16PKPaymentNetworkaGvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[PassKit.PKPaymentNetwork]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKPaymentNetwork",
+                        "printedName": "PassKit.PKPaymentNetwork",
+                        "usr": "c:@T@PKPaymentNetwork"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setSupportedNetworks:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC17supportedNetworksSaySo16PKPaymentNetworkaGvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC17supportedNetworksSaySo16PKPaymentNetworkaGvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC17supportedNetworksSaySo16PKPaymentNetworkaGvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "billingAddress",
+            "printedName": "billingAddress",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PassKit.PKContact?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PKContact",
+                    "printedName": "PassKit.PKContact",
+                    "usr": "c:objc(cs)PKContact"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)billingAddress",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC14billingAddressSo9PKContactCSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PassKit.PKContact?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKContact",
+                        "printedName": "PassKit.PKContact",
+                        "usr": "c:objc(cs)PKContact"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)billingAddress",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC14billingAddressSo9PKContactCSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PassKit.PKContact?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKContact",
+                        "printedName": "PassKit.PKContact",
+                        "usr": "c:objc(cs)PKContact"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setBillingAddress:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC14billingAddressSo9PKContactCSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC14billingAddressSo9PKContactCSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC14billingAddressSo9PKContactCSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shippingAddress",
+            "printedName": "shippingAddress",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PassKit.PKContact?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PKContact",
+                    "printedName": "PassKit.PKContact",
+                    "usr": "c:objc(cs)PKContact"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)shippingAddress",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingAddressSo9PKContactCSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PassKit.PKContact?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKContact",
+                        "printedName": "PassKit.PKContact",
+                        "usr": "c:objc(cs)PKContact"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)shippingAddress",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingAddressSo9PKContactCSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PassKit.PKContact?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKContact",
+                        "printedName": "PassKit.PKContact",
+                        "usr": "c:objc(cs)PKContact"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setShippingAddress:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingAddressSo9PKContactCSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC15shippingAddressSo9PKContactCSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingAddressSo9PKContactCSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shippingMethods",
+            "printedName": "shippingMethods",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[PassKit.PKShippingMethod]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[PassKit.PKShippingMethod]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PKShippingMethod",
+                        "printedName": "PassKit.PKShippingMethod",
+                        "usr": "c:objc(cs)PKShippingMethod"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)shippingMethods",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingMethodsSaySo16PKShippingMethodCGSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[PassKit.PKShippingMethod]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[PassKit.PKShippingMethod]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "PKShippingMethod",
+                            "printedName": "PassKit.PKShippingMethod",
+                            "usr": "c:objc(cs)PKShippingMethod"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)shippingMethods",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingMethodsSaySo16PKShippingMethodCGSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[PassKit.PKShippingMethod]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[PassKit.PKShippingMethod]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "PKShippingMethod",
+                            "printedName": "PassKit.PKShippingMethod",
+                            "usr": "c:objc(cs)PKShippingMethod"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setShippingMethods:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingMethodsSaySo16PKShippingMethodCGSgvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC15shippingMethodsSaySo16PKShippingMethodCGSgvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC15shippingMethodsSaySo16PKShippingMethodCGSgvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "environment",
+            "printedName": "environment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUEnvironment",
+                "printedName": "PayUApplePayKit.PayUEnvironment",
+                "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)environment",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11environmentAA0A12UEnvironmentOvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUEnvironment",
+                    "printedName": "PayUApplePayKit.PayUEnvironment",
+                    "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)environment",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11environmentAA0A12UEnvironmentOvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "authOnly",
+            "printedName": "authOnly",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(py)authOnly",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8authOnlySbvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)authOnly",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8authOnlySbvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)setAuthOnly:",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8authOnlySbvs",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0abA13ConfigurationC8authOnlySbvM",
+                "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC8authOnlySbvM",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(merchantKey:merchantName:transactionId:amount:productInfo:firstName:email:phone:environment:currencyCode:countryCode:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePayConfiguration",
+                "printedName": "PayUApplePayKit.PayUApplePayConfiguration",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUEnvironment",
+                "printedName": "PayUApplePayKit.PayUEnvironment",
+                "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)initWithMerchantKey:merchantName:transactionId:amount:productInfo:firstName:email:phone:environment:currencyCode:countryCode:",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC11merchantKey0E4Name13transactionId6amount11productInfo05firstG05email5phone11environment12currencyCode07countryR0ACSS_S7SAA0A12UEnvironmentOS2Stcfc",
+            "moduleName": "PayUApplePayKit",
+            "objc_name": "initWithMerchantKey:merchantName:transactionId:amount:productInfo:firstName:email:phone:environment:currencyCode:countryCode:",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePayConfiguration",
+                "printedName": "PayUApplePayKit.PayUApplePayConfiguration",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration(im)init",
+            "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationCACycfc",
+            "moduleName": "PayUApplePayKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration",
+        "mangledName": "$s09PayUAppleA3Kit0abA13ConfigurationC",
+        "moduleName": "PayUApplePayKit",
+        "objc_name": "PayUApplePayConfiguration",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUEnvironment",
+        "printedName": "PayUEnvironment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "PROD",
+            "printedName": "PROD",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUEnvironment.Type) -> PayUApplePayKit.PayUEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUEnvironment",
+                    "printedName": "PayUApplePayKit.PayUEnvironment",
+                    "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUEnvironment",
+                        "printedName": "PayUApplePayKit.PayUEnvironment",
+                        "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment@PayUEnvironmentPROD",
+            "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO4PRODyA2CmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "UAT",
+            "printedName": "UAT",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUEnvironment.Type) -> PayUApplePayKit.PayUEnvironment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUEnvironment",
+                    "printedName": "PayUApplePayKit.PayUEnvironment",
+                    "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUEnvironment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUEnvironment",
+                        "printedName": "PayUApplePayKit.PayUEnvironment",
+                        "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment@PayUEnvironmentUAT",
+            "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO3UATyA2CmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUApplePayKit.PayUEnvironment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUEnvironment",
+                    "printedName": "PayUApplePayKit.PayUEnvironment",
+                    "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:09PayUAppleA3Kit0A12UEnvironmentO8rawValueACSgSi_tcfc",
+            "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO8rawValueACSgSi_tcfc",
+            "moduleName": "PayUApplePayKit",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:09PayUAppleA3Kit0A12UEnvironmentO8rawValueSivp",
+            "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO8rawValueSivp",
+            "moduleName": "PayUApplePayKit",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0A12UEnvironmentO8rawValueSivg",
+                "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO8rawValueSivg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "c:@M@PayUApplePayKit@E@PayUEnvironment",
+        "mangledName": "$s09PayUAppleA3Kit0A12UEnvironmentO",
+        "moduleName": "PayUApplePayKit",
+        "objc_name": "PayUEnvironment",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "Int",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUApplePayDelegate",
+        "printedName": "PayUApplePayDelegate",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "onPaymentSuccess",
+            "printedName": "onPaymentSuccess(response:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)onPaymentSuccess:",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP16onPaymentSuccess8responseySDySSypG_tF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "onPaymentSuccess:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onAuthenticateSuccess",
+            "printedName": "onAuthenticateSuccess(response:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)onAuthenticateSuccess:",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP21onAuthenticateSuccess8responseySDySSypG_tF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "onAuthenticateSuccess:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onFailure",
+            "printedName": "onFailure(error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUFailure",
+                "printedName": "PayUApplePayKit.PayUFailure",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)onFailure:",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP9onFailure5erroryAA0A8UFailureC_tF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "onFailure:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onError",
+            "printedName": "onError(error:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)onError:",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP7onError5errorys0F0_p_tF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "onError:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "onCancel",
+            "printedName": "onCancel()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)onCancel",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP8onCancelyyF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "onCancel",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "generateHash",
+            "printedName": "generateHash(hashData:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "([Swift.String : Swift.String]) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate(im)generateHash:completion:",
+            "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP12generateHash8hashData10completionySDyS2SG_yAGctF",
+            "moduleName": "PayUApplePayKit",
+            "genericSig": "<τ_0_0 where τ_0_0 : PayUApplePayKit.PayUApplePayDelegate>",
+            "sugared_genericSig": "<Self where Self : PayUApplePayKit.PayUApplePayDelegate>",
+            "protocolReq": true,
+            "objc_name": "generateHash:completion:",
+            "declAttributes": [
+              "ObjC",
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate",
+        "mangledName": "$s09PayUAppleA3Kit0abA8DelegateP",
+        "moduleName": "PayUApplePayKit",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "objc_name": "PayUApplePayDelegate",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUFailure",
+        "printedName": "PayUFailure",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(py)code",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureC4codeSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)code",
+                "mangledName": "$s09PayUAppleA3Kit0A8UFailureC4codeSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "message",
+            "printedName": "message",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(py)message",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureC7messageSSvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)message",
+                "mangledName": "$s09PayUAppleA3Kit0A8UFailureC7messageSSvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isRetryable",
+            "printedName": "isRetryable",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(py)isRetryable",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureC11isRetryableSbvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)isRetryable",
+                "mangledName": "$s09PayUAppleA3Kit0A8UFailureC11isRetryableSbvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "retryCount",
+            "printedName": "retryCount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSNumber",
+                    "printedName": "Foundation.NSNumber",
+                    "usr": "c:objc(cs)NSNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(py)retryCount",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureC10retryCountSo8NSNumberCSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)retryCount",
+                "mangledName": "$s09PayUAppleA3Kit0A8UFailureC10retryCountSo8NSNumberCSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "raw",
+            "printedName": "raw",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(py)raw",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureC3rawSDySSypGSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String : Any]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Dictionary",
+                        "printedName": "[Swift.String : Any]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProtocolComposition",
+                            "printedName": "Any"
+                          }
+                        ],
+                        "usr": "s:SD"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)raw",
+                "mangledName": "$s09PayUAppleA3Kit0A8UFailureC3rawSDySSypGSgvg",
+                "moduleName": "PayUApplePayKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUFailure",
+                "printedName": "PayUApplePayKit.PayUFailure",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure(im)init",
+            "mangledName": "$s09PayUAppleA3Kit0A8UFailureCACycfc",
+            "moduleName": "PayUApplePayKit",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUApplePayKit@objc(cs)PayUFailure",
+        "mangledName": "$s09PayUAppleA3Kit0A8UFailureC",
+        "moduleName": "PayUApplePayKit",
+        "objc_name": "PayUFailure",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PayUCrashReporter",
+        "printedName": "PayUCrashReporter",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUApplePay",
+        "printedName": "PayUApplePay",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePay",
+                "printedName": "PayUApplePayKit.PayUApplePay",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay(im)init",
+            "mangledName": "$s09PayUAppleA3Kit0abA0CACycfc",
+            "moduleName": "PayUApplePayKit",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "initializeSDK",
+            "printedName": "initializeSDK()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay(cm)initializeSDK",
+            "mangledName": "$s09PayUAppleA3Kit0abA0C13initializeSDKyyFZ",
+            "moduleName": "PayUApplePayKit",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "canMakePayment",
+            "printedName": "canMakePayment(configuration:delegate:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePayConfiguration",
+                "printedName": "PayUApplePayKit.PayUApplePayConfiguration",
+                "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePayDelegate",
+                "printedName": "any PayUApplePayKit.PayUApplePayDelegate",
+                "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay(im)canMakePaymentWithConfiguration:delegate:completion:",
+            "mangledName": "$s09PayUAppleA3Kit0abA0C14canMakePayment13configuration8delegate10completionyAA0abA13ConfigurationC_AA0abA8Delegate_pySbctF",
+            "moduleName": "PayUApplePayKit",
+            "objc_name": "canMakePaymentWithConfiguration:delegate:completion:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "initiateApplePayPayment",
+            "printedName": "initiateApplePayPayment(viewController:delegate:configuration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewController",
+                "printedName": "UIKit.UIViewController",
+                "usr": "c:objc(cs)UIViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PayUApplePayDelegate",
+                "printedName": "any PayUApplePayKit.PayUApplePayDelegate",
+                "usr": "c:@M@PayUApplePayKit@objc(pl)PayUApplePayDelegate"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PayUApplePayKit.PayUApplePayConfiguration?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUApplePayConfiguration",
+                    "printedName": "PayUApplePayKit.PayUApplePayConfiguration",
+                    "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePayConfiguration"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay(im)initiateApplePayPaymentWithViewController:delegate:configuration:",
+            "mangledName": "$s09PayUAppleA3Kit0abA0C013initiateAppleA7Payment14viewController8delegate13configurationySo06UIViewH0C_AA0abA8Delegate_pAA0abA13ConfigurationCSgtF",
+            "moduleName": "PayUApplePayKit",
+            "objc_name": "initiateApplePayPaymentWithViewController:delegate:configuration:",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@PayUApplePayKit@objc(cs)PayUApplePay",
+        "mangledName": "$s09PayUAppleA3Kit0abA0C",
+        "moduleName": "PayUApplePayKit",
+        "objc_name": "PayUApplePay",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PassKit",
+        "printedName": "PassKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PayUError",
+        "printedName": "PayUError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidConfiguration",
+            "printedName": "invalidConfiguration",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (Swift.String) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO20invalidConfigurationyACSScACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO20invalidConfigurationyACSScACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "network",
+            "printedName": "network",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (any Swift.Error) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(any Swift.Error) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(underlying: any Swift.Error)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Error",
+                            "printedName": "any Swift.Error",
+                            "usr": "s:s5ErrorP"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO7networkyACs5Error_p_tcACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO7networkyACs5Error_p_tcACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sessionCreationFailed",
+            "printedName": "sessionCreationFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (Swift.String) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO21sessionCreationFailedyACSScACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO21sessionCreationFailedyACSScACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "decryptionFailed",
+            "printedName": "decryptionFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (Swift.String) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO16decryptionFailedyACSScACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO16decryptionFailedyACSScACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidResponse",
+            "printedName": "invalidResponse",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (Swift.String) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO15invalidResponseyACSScACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO15invalidResponseyACSScACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidToken",
+            "printedName": "invalidToken",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUError",
+                    "printedName": "PayUApplePayKit.PayUError",
+                    "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO12invalidTokenyA2CmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO12invalidTokenyA2CmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashGenerationFailed",
+            "printedName": "hashGenerationFailed",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUError",
+                    "printedName": "PayUApplePayKit.PayUError",
+                    "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO20hashGenerationFailedyA2CmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO20hashGenerationFailedyA2CmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unknown",
+            "printedName": "unknown",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> (Swift.String) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PayUApplePayKit.PayUError",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO7unknownyACSScACmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO7unknownyACSScACmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "paymentAlreadyInProgress",
+            "printedName": "paymentAlreadyInProgress",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PayUApplePayKit.PayUError.Type) -> PayUApplePayKit.PayUError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PayUError",
+                    "printedName": "PayUApplePayKit.PayUError",
+                    "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PayUApplePayKit.PayUError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "PayUError",
+                        "printedName": "PayUApplePayKit.PayUError",
+                        "usr": "s:09PayUAppleA3Kit0A6UErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO24paymentAlreadyInProgressyA2CmF",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO24paymentAlreadyInProgressyA2CmF",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorDescription",
+            "printedName": "errorDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO16errorDescriptionSSSgvp",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO16errorDescriptionSSSgvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0A6UErrorO16errorDescriptionSSSgvg",
+                "mangledName": "$s09PayUAppleA3Kit0A6UErrorO16errorDescriptionSSSgvg",
+                "moduleName": "PayUApplePayKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorDomain",
+            "printedName": "errorDomain",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO11errorDomainSSvpZ",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO11errorDomainSSvpZ",
+            "moduleName": "PayUApplePayKit",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0A6UErrorO11errorDomainSSvgZ",
+                "mangledName": "$s09PayUAppleA3Kit0A6UErrorO11errorDomainSSvgZ",
+                "moduleName": "PayUApplePayKit",
+                "static": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorCode",
+            "printedName": "errorCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO9errorCodeSivp",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO9errorCodeSivp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0A6UErrorO9errorCodeSivg",
+                "mangledName": "$s09PayUAppleA3Kit0A6UErrorO9errorCodeSivg",
+                "moduleName": "PayUApplePayKit",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "errorUserInfo",
+            "printedName": "errorUserInfo",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:09PayUAppleA3Kit0A6UErrorO13errorUserInfoSDySSypGvp",
+            "mangledName": "$s09PayUAppleA3Kit0A6UErrorO13errorUserInfoSDySSypGvp",
+            "moduleName": "PayUApplePayKit",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:09PayUAppleA3Kit0A6UErrorO13errorUserInfoSDySSypGvg",
+                "mangledName": "$s09PayUAppleA3Kit0A6UErrorO13errorUserInfoSDySSypGvg",
+                "moduleName": "PayUApplePayKit",
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:09PayUAppleA3Kit0A6UErrorO",
+        "mangledName": "$s09PayUAppleA3Kit0A6UErrorO",
+        "moduleName": "PayUApplePayKit",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LocalizedError",
+            "printedName": "LocalizedError",
+            "usr": "s:10Foundation14LocalizedErrorP",
+            "mangledName": "$s10Foundation14LocalizedErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomNSError",
+            "printedName": "CustomNSError",
+            "usr": "s:10Foundation13CustomNSErrorP",
+            "mangledName": "$s10Foundation13CustomNSErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "PayUAnalyticsKit",
+        "printedName": "PayUAnalyticsKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "PayUApplePayKit"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Config\/PayUApplePayConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2464,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Config\/PayUApplePayConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 2779,
+      "length": 5,
+      "value": "\"INR\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Config\/PayUApplePayConfiguration.swift",
+      "kind": "StringLiteral",
+      "offset": 2816,
+      "length": 4,
+      "value": "\"IN\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Config\/PayUEnvironment.swift",
+      "kind": "IntegerLiteral",
+      "offset": 163,
+      "length": 3,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Delegate\/Responses.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1051,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Hashing\/HashBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 442,
+      "length": 22,
+      "value": "\"get_checkout_details\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Hashing\/HashBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 496,
+      "length": 20,
+      "value": "\"applepay_authorize\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Hashing\/HashBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 546,
+      "length": 18,
+      "value": "\"applepay_decrypt\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Hashing\/HashBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 1344,
+      "length": 10,
+      "value": "\"hashName\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Hashing\/HashBuilder.swift",
+      "kind": "StringLiteral",
+      "offset": 1383,
+      "length": 12,
+      "value": "\"hashString\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 630,
+      "length": 13,
+      "value": "\"x-payu-hash\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1054,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "Dictionary",
+      "offset": 2812,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "Array",
+      "offset": 9591,
+      "length": 190,
+      "value": "[\"authentication_info\", \"hash\", \"token\", \"paymentData\", \"publicKey\", \"privateKey\", \"applicationPrimaryAccountNumber\", \"email\", \"phone\", \"firstname\", \"lastname\"]"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 12501,
+      "length": 6,
+      "value": "\"-._~\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/APIClient.swift",
+      "kind": "StringLiteral",
+      "offset": 12901,
+      "length": 17,
+      "value": "\"-._~\"{}[],:\/\\\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 616,
+      "length": 5,
+      "value": "\"iOS\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 650,
+      "length": 3,
+      "value": "\"2\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 681,
+      "length": 9,
+      "value": "\"iOS_SDK\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1142,
+      "length": 22,
+      "value": "\"getAdditionalCharges\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1166,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1180,
+      "length": 21,
+      "value": "\"getTaxSpecification\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1203,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1217,
+      "length": 17,
+      "value": "\"checkDownStatus\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1236,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1250,
+      "length": 27,
+      "value": "\"getExtendedPaymentDetails\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1279,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1293,
+      "length": 26,
+      "value": "\"checkCustomerEligibility\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1321,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1335,
+      "length": 20,
+      "value": "\"getMerchantDetails\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1357,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1371,
+      "length": 34,
+      "value": "\"getPaymentDetailsWithExtraFields\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1407,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "StringLiteral",
+      "offset": 1421,
+      "length": 15,
+      "value": "\"getSdkDetails\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1438,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3900,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "Array",
+      "offset": 3972,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Networking\/PayUApplePayAPI.swift",
+      "kind": "Array",
+      "offset": 4162,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/BankcodeMapper.swift",
+      "kind": "StringLiteral",
+      "offset": 438,
+      "length": 6,
+      "value": "\"CCAP\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/BankcodeMapper.swift",
+      "kind": "StringLiteral",
+      "offset": 472,
+      "length": 8,
+      "value": "\"VISAAP\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/BankcodeMapper.swift",
+      "kind": "StringLiteral",
+      "offset": 514,
+      "length": 8,
+      "value": "\"MASTAP\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/RedactingLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 779,
+      "length": 18,
+      "value": "\"in.payu.applepay\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/RedactingLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 809,
+      "length": 14,
+      "value": "\"PayUApplePay\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1015,
+      "length": 36,
+      "value": "\"applepay_eligibility_check_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1096,
+      "length": 38,
+      "value": "\"applepay_eligibility_check_completed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1199,
+      "length": 33,
+      "value": "\"applepay_session_create_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1277,
+      "length": 35,
+      "value": "\"applepay_session_create_succeeded\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1357,
+      "length": 32,
+      "value": "\"applepay_session_create_failed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1452,
+      "length": 32,
+      "value": "\"applepay_sheet_present_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1529,
+      "length": 31,
+      "value": "\"applepay_sheet_present_failed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1605,
+      "length": 27,
+      "value": "\"applepay_sheet_did_finish\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1677,
+      "length": 26,
+      "value": "\"applepay_sheet_cancelled\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1784,
+      "length": 29,
+      "value": "\"applepay_payment_authorized\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1858,
+      "length": 38,
+      "value": "\"applepay_authentication_info_invalid\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1941,
+      "length": 28,
+      "value": "\"applepay_authorize_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2014,
+      "length": 30,
+      "value": "\"applepay_authorize_succeeded\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2089,
+      "length": 27,
+      "value": "\"applepay_authorize_failed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2161,
+      "length": 26,
+      "value": "\"applepay_decrypt_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2232,
+      "length": 28,
+      "value": "\"applepay_decrypt_succeeded\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2305,
+      "length": 25,
+      "value": "\"applepay_decrypt_failed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2395,
+      "length": 25,
+      "value": "\"applepay_hash_requested\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2465,
+      "length": 24,
+      "value": "\"applepay_hash_received\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2534,
+      "length": 23,
+      "value": "\"applepay_hash_timeout\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2633,
+      "length": 27,
+      "value": "\"applepay_callback_success\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2705,
+      "length": 27,
+      "value": "\"applepay_callback_failure\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2777,
+      "length": 25,
+      "value": "\"applepay_callback_error\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2847,
+      "length": 26,
+      "value": "\"applepay_callback_cancel\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2942,
+      "length": 30,
+      "value": "\"applepay_api_request_started\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3017,
+      "length": 32,
+      "value": "\"applepay_api_request_completed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3094,
+      "length": 29,
+      "value": "\"applepay_api_request_failed\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3206,
+      "length": 32,
+      "value": "\"applepay_invalid_configuration\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3283,
+      "length": 37,
+      "value": "\"applepay_crash_reporter_initialized\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 6471,
+      "length": 3,
+      "value": "\"\/\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6667,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6674,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6681,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 6721,
+      "length": 6,
+      "value": "\"%dGB\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 6768,
+      "length": 25,
+      "value": "\"Capacity is unavailable\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 6823,
+      "length": 65,
+      "value": "\"Error retrieving memory capacity: \""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 6887,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Support\/ApplePayEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 7410,
+      "length": 18,
+      "value": "\"in.payu.applepay\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 217,
+      "length": 5,
+      "value": "\"key\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 246,
+      "length": 7,
+      "value": "\"txnid\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 278,
+      "length": 8,
+      "value": "\"amount\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 307,
+      "length": 4,
+      "value": "\"pg\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 338,
+      "length": 10,
+      "value": "\"bankcode\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 385,
+      "length": 21,
+      "value": "\"authentication_info\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 429,
+      "length": 6,
+      "value": "\"hash\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 463,
+      "length": 11,
+      "value": "\"firstname\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 501,
+      "length": 10,
+      "value": "\"lastname\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 535,
+      "length": 7,
+      "value": "\"email\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 566,
+      "length": 7,
+      "value": "\"phone\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 603,
+      "length": 13,
+      "value": "\"productinfo\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 642,
+      "length": 9,
+      "value": "\"country\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 674,
+      "length": 6,
+      "value": "\"city\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 704,
+      "length": 7,
+      "value": "\"state\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 738,
+      "length": 10,
+      "value": "\"address1\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 774,
+      "length": 9,
+      "value": "\"zipcode\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 806,
+      "length": 6,
+      "value": "\"udf1\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/PayUAPFieldKeys.swift",
+      "kind": "StringLiteral",
+      "offset": 835,
+      "length": 6,
+      "value": "\"udf2\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 296,
+      "length": 50,
+      "value": "\"configuration_missing_in_initiateApplePayPayment\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 383,
+      "length": 29,
+      "value": "\"payment_already_in_progress\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 450,
+      "length": 28,
+      "value": "\"missing_merchantIdentifier\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 521,
+      "length": 34,
+      "value": "\"merchantIdentifier_not_available\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 600,
+      "length": 37,
+      "value": "\"pkcontroller_present_returned_false\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 678,
+      "length": 31,
+      "value": "\"AuthenticationInfoBuilder_nil\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 731,
+      "length": 12,
+      "value": "\"soft_retry\""
+    },
+    {
+      "filePath": "\/Users\/amit.salaria\/Documents\/Gitlab\/payu-applepay-ios\/PayUApplePay\/Sources\/PayUApplePay\/Payment\/FailureReason.swift",
+      "kind": "StringLiteral",
+      "offset": 770,
+      "length": 18,
+      "value": "\"non_success_json\""
+    }
+  ]
+}
