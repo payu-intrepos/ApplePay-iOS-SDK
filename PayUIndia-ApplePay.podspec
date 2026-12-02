@@ -14,7 +14,7 @@ Pod::Spec.new do |s|
   s.documentation_url   = "https://docs.payu.in/"
   s.platform            = :ios , "15.0"
   s.vendored_frameworks = 'PayUApplePayKit.xcframework'
-  s.dependency            'PayUIndia-NetworkReachability', '~> 2.1'
+  s.dependency            'PayUIndia-Analytics', '~> 4.0'
   s.dependency            'PayUIndia-CrashReporter', '~> 4.0'
 
 end
